@@ -31,7 +31,7 @@ When you start your agents the Agentscape configuration tool will open up asking
 * Now two windows open
   * a status window containing the connection information
   * a `RoverMonitor` window 
-  * **rovermonitor figure here**
+  * ![AgentScape editor window](/images/AS-editor.png)
 * If everything worked you can now you can run your simulations 
 
 #### running a simulation
