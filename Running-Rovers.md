@@ -3,9 +3,9 @@
 To run agentscape you need a file containing your information on the world, a second file containing your agents and preferably a logback configuration file. It is also beneficial to open two terminals, one for the agentscape server and one for your agents.
 
 Required files:
-* agentscape [world file]()
-* agentscape [agents configuration]() 
-* [logback]() file
+* agentscape [world file](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/RoverWorld.xml)
+* agentscape [agents configuration](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/RoverAgents.xml) 
+* [logback](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/logback-stats.xml) file
 
 #### Starting the world
 * navigate into your agentscape directory, e.g. `/home/[user]/agentscape/2.0.0`
