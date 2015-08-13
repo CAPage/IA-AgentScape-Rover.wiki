@@ -23,7 +23,7 @@ When you start your agents the Agentscape configuration tool will open up asking
   * if you have an agent configuration file say **Yes** and then select your agents configuration
   * if not, say **No** and have a look at [configure agents]
 * you should now see the "AgentScape Configuration Editor"
-* **figure here [figure agentscape]**
+* ![AgentScape editor window](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/images/AS-editor.png)
 * on the left side a small tree containing your agents is given. If you click on one agent you can configure additional parameters or the amount of agents of this type you want to instantiate.
 * Now Select Run -> Run
   * If the server is not running you will presented with a warning otherwise you get a lift of different locations on the server.
@@ -31,7 +31,7 @@ When you start your agents the Agentscape configuration tool will open up asking
 * Now two windows open
   * a status window containing the connection information
   * a `RoverMonitor` window 
-  * ![AgentScape editor window](/images/AS-editor.png)
+  * ![AgentScape editor window](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/images/AS-rovermonitor.png)
 * If everything worked you can now you can run your simulations 
 
 #### running a simulation
