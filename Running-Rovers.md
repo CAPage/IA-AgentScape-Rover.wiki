@@ -35,9 +35,20 @@ When you start your agents the Agentscape configuration tool will open up asking
 * If everything worked you can now you can run your simulations 
 
 #### running a simulation
-Assuming you started a server and started the agents which opened the Rovermonitor you are now set to run your agent simulation.
-On
+Assuming you started a server and started the agents, this should haven opened the Rovermonitor.
+
+* You are now set to run your agent simulation. 
+* In the RoverMonitor you can set the simulation speed and pick a specific scenario.
+* Confirm your choices by selecting selecting the scenario.
+* Start your simulation
+* Now the agents should start moving
 
 
 #### Additional Information
+* when running the simulation logs files are created for the agents and for the system
+  * the logs are saved in your agentscape folder
+  * the **stats** subfolder contains statistical information about the performance of each team of rovers
+  * the **agent** subfolder contains the agent logs plus their connection information and is useful when it comes to crashes
+  * the **service** folder contains the server side information and the world logic part of your simulation
+  * the `middleware.log` contains information about agentscape and its internal processes. Meaning everything which is higher up in the execution chain than your world and agent logs
 * if you want to modify the logback file have a look at the [logback manual](http://logback.qos.ch/manual/) and at the `RoverStats` class within the `rover.service` module for an example
