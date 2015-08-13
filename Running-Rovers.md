@@ -1,11 +1,43 @@
 ## Running the Rover:
 
-#### start lookup
-`java -jar lib/aslookup.jar 8080`
-#### start server
-`java -jar lib/asstartup.jar -L http://localhost:8080 <myworld>`
+To run agentscape you need a file containing your information on the world, a second file containing your agents and preferably a logback configuration file. It is also beneficial to open two terminals, one for the agentscape server and one for your agents.
 
-#### start monitor
-`java -jar lib/injector.jar agents/rover-monitor-0.0.1.jar <myworld>`
-#### start agent
-`java -jar lib/injector.jar agents/rover-agent-0.0.1.jar <myworld>`
+Required files:
+* agentscape [world file]()
+* agentscape [agents configuration]() 
+* [logback]() file
+
+#### Starting the world
+* navigate into your agentscape directory, e.g. `/home/[user]/agentscape/2.0.0`
+* copy the world configuration file into your agentscape directory
+* if you have a logback configuration copy it in the same directory if not use following command to run agentscape `java -jar lib/boot.jar ./RoverWorld.xml`
+* if you have a logback file start your world `java -Dlogback.configurationFile=logback-stats.xml -jar lib/boot.jar ./RoverWorld.xml` this way
+
+#### Starting your agents
+When you start your agents the Agentscape configuration tool will open up asking you if you have a configuration file. Simply click `yes` and point to your agents configuration file. Running the agents will open up the `RoverMonitor` offering you a view of the world and a status dialogue for your agents.
+
+* copy your agents configuration into your agentscape folder to make it easier later on
+* navigateinto your agentscape folder
+* start the agentscape configuration tool `java -jar lib/config.jar`
+* you are now asked if you have a configuration file:
+  * if you have an agent configuration file say **Yes** and then select your agents configuration
+  * if not, say **No** and have a look at [configure agents]
+* you should now see the "AgentScape Configuration Editor"
+* **figure here [figure agentscape]**
+* on the left side a small tree containing your agents is given. If you click on one agent you can configure additional parameters or the amount of agents of this type you want to instantiate.
+* Now Select Run -> Run
+  * If the server is not running you will presented with a warning otherwise you get a lift of different locations on the server.
+  * If you want to run agents your own agents select the "Individual World" if you want to run against another server select the appropriate other :)
+* Now two windows open
+  * a status window containing the connection information
+  * a `RoverMonitor` window 
+  * **rovermonitor figure here**
+* If everything worked you can now you can run your simulations 
+
+#### running a simulation
+Assuming you started a server and started the agents which opened the Rovermonitor you are now set to run your agent simulation.
+On
+
+
+#### Additional Information
+* if you want to modify the logback file have a look at the [logback manual](http://logback.qos.ch/manual/) and at the `RoverStats` class within the `rover.service` module for an example
