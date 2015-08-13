@@ -1,0 +1,17 @@
+<agentscape xmlns="http://www.agentscape.org/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <lookup host="localhost" port="9999"/>
+  <location name="Individual">
+    <host name="Localhost" lookupserver="true" locationmanager="true">
+      <config>
+        <services>
+          <service name="RoverService" access="world" enabled="true">
+            <desc>
+              <itfClass>rover.RoverService</itfClass>
+              <implClass>rover.RoverServiceImpl</implClass>
+            </desc>
+          </service>
+        </services>
+      </config>
+    </host>
+  </location>
+</agentscape>
