@@ -9,16 +9,18 @@ Install VirtualBox either on Mac or Windows using the provided installers.
 * How to start from scratch [guide](AgentScape-Rover-Virtual-Machine-Guide)
 
 
-#### Using the Bath 
+#### Using the Bath Image
+* Download the Bath ubuntu [image]()
+* Unzip the virtual machine onto a drive which has at least 10GB of free disk space
+* Open VirtualBox and then import the image or the image (or double click the vbox file)
+* You now have root access to a Ubuntu 14.04 image containing all required packages:
+  * Your username is adminuser and your password is the same (adminuser)
+  * Eclipse, Maven, Git, SmartGit are installed
+  * AgentScape is already in `~/Documents/projects/agentscape`
+  * The rover code is available in `~/Documents/projects/IA-rover`
+  * Smartgit is configured so you can easily update to the latest version 
 
-Unzip the provided [image](http://vdi-downloads.dynalias.net/VMs/Ubuntu/14.04/VirtualBox_Ubuntu-14.04.1-amd64-desktop_VDI-%5bVirtualBoxImages.com%5d.rar) (size roughly 10GB)
-Open VirtualBox and then open the image (or double click the vbox file)
-You now have root access to a Ubuntu 14.04 image containing all required packages
-AgentScape is already in `~/agentscape`
-Your username is adminuser and your password is the same (adminuser)
-You can find the rover code in your home.
-If you want another text editor you can install eclipse or sublime or intellij ide to develop your code
-
+If you want another text editor you can install Eclipse or sublime or IntelliJ to develop your code however the project was developed and tested with IntelliJ and Eclipse
 
 ### Without VirtualBox:
 ---
