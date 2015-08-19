@@ -10,15 +10,7 @@ Install VirtualBox either on Mac or Windows using the provided installers.
 
 
 #### Using the Bath Image
-* Download the Bath ubuntu [image]()
-* Unzip the virtual machine onto a drive which has at least 10GB of free disk space
-* Open VirtualBox and then import the image or the image (or double click the vbox file)
-* You now have root access to a Ubuntu 14.04 image containing all required packages:
-  * Your username is adminuser and your password is the same (adminuser)
-  * Eclipse, Maven, Git, SmartGit are installed
-  * AgentScape is already in `~/Documents/projects/agentscape`
-  * The rover code is available in `~/Documents/projects/IA-rover`
-  * Smartgit is configured so you can easily update to the latest version 
+* How to start with the Bath provided image [guide](AgentScape-Rover-Bath-Guide)
 
 If you want another text editor you can install Eclipse or sublime or IntelliJ to develop your code however the project was developed and tested with IntelliJ and Eclipse
 
