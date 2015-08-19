@@ -8,4 +8,4 @@
   * AgentScape is already in `~/Documents/projects/agentscape`
   * The rover code is available in `~/Documents/projects/IA-rover`
   * Smartgit is configured so you can easily update to the latest version
-* continue [here](https://github.com/suegy/IA-AgentScape-Rover/wiki/AgentScape-Rover-Linux-Windows-Mac-Configuration#building-the-rover-infrastructure)
+* continue [here](https://github.com/suegy/IA-AgentScape-Rover/wiki/Running-Rovers#running-the-rover)
