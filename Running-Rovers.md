@@ -6,6 +6,7 @@ Required files:
 * agentscape [world file](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/RoverWorld.xml)
 * agentscape [agents configuration](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/RoverAgents.xml) 
 * [logback](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/logback-stats.xml) file
+* get a [scenario pack](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/scenarios-IA.zip) or build your own one using the `rover.services.ScenarioFactory` (not needed when using the Bath VM)
 
 #### Starting the world
 * navigate into your agentscape directory, e.g. `/home/[user]/agentscape/2.0.0`
