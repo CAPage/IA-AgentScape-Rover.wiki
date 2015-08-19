@@ -14,11 +14,14 @@ Install VirtualBox either on Mac or Windows using the provided installers.
 
 If you want another text editor you can install Eclipse or sublime or IntelliJ to develop your code however the project was developed and tested with IntelliJ and Eclipse
 
-### Without VirtualBox:
+### Setting up the rover without a virtual image:
 ---
-This zip file contains the starter code for the rovers coursework.
+* If you want to do the "**everything-yourself-without-the-virtual-machine-[guide](https://github.com/suegy/IA-AgentScape-Rover/wiki/AgentScape-Rover-Linux-Configuration#without-virtualbox)**"
 
-First, install Agentscape 2 Milestone 2.
+
+
+## Running AgentScape and the Rover Code:
+---
 
 Then, edit each of the for pom.xml files
 ```
@@ -33,10 +36,6 @@ and change the line
 to point to wherever you installed agentscape.
 
 Then use maven to `mvn install` to compile the code for each of those four projects. 
-
-
-## Running AgentScape and the Rover Code:
----
 This will automatically install the jar files into the appropriate places in your agentscape directory.  
 Agents will go in `agents/`, the service will go in `services/` etc.  
 You probably need to compile shared first, then service, and then the monitor and rover agents.
