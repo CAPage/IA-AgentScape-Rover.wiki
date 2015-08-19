@@ -6,8 +6,8 @@
         <services>
           <service name="RoverService" access="world" enabled="true">
             <desc>
-              <itfClass>rover.RoverService</itfClass>
-              <implClass>rover.RoverServiceImpl</implClass>
+              <itfClass>rover.IRoverService</itfClass>
+              <implClass>rover.RoverService</implClass>
             </desc>
           </service>
         </services>
