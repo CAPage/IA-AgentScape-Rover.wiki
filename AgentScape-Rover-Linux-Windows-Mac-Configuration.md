@@ -11,8 +11,13 @@ Install and configure following software:
 * install Eclipse or IntelliJ
 * Install agentscape into a folder which has write access from your current user account (tested is agentscape 2.0.0)
 *git clone this project into a directory relatively close to the agentscape one  `git clone https://github.com/suegy/IA-AgentScape-Rover.git`
-* Then, edit each of the for pom.xml files and change the line `<org.iids.aos.install.path>${user.home}/agents-coursework/agentscape</org.iids.aos.install.path>`
-to point to wherever you installed agentscape 
+
+
+### Building the rover infrastructure
+* IFF you are using Eclipse or IntelliJ `${user.home}` will point towards `/home/[username]` on Linux machines and `C:\Users\[username]` on Windows and I don't know where to on the MAC
+* if you are building from command line please edit each of the for pom.xml files and change the line `<org.iids.aos.install.path>$AGENTSCAPE_HOME/2.0.0</org.iids.aos.install.path>` and
+`<as.dir>${user.home}/Documents/projects/agentscape</as.dir>` to point to wherever you installed agentscape folder
+
 ```
 rover/pom.xml
 rover.shared/pom.xml
