@@ -16,7 +16,7 @@ If you want another text editor you can install Eclipse or sublime or IntelliJ t
 
 ### Setting up the rover without a virtual image:
 ---
-* If you want to do the "**everything-yourself-without-the-virtual-machine-[guide](AgentScape-Rover-Linux-Windows-Mac-Configuration)**"
+* If you want to do the "**everything-yourself-without-the-virtual-machine-[guide](AgentScape-Rover-Linux-Windows-Mac-Configuration)**", a general guide for setting up an agentscape environment. Be aware that it is relatively high-level and you need to know what you are doing.
 
 
 
