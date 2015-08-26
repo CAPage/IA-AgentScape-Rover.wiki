@@ -13,7 +13,7 @@ Required files _(already provided with the Bath image)_:
 * navigate into your agentscape directory, e.g. `/home/[user]/agentscape/2.0.0`
 * copy the world configuration file, e.g. `RoverWorld.xml`, into your agentscape directory
 * if you do not need logging or have no logback configuration use following command to run agentscape `java -jar lib/boot.jar ./RoverWorld.xml`
-* if you want to enable logging download the [logback] configuration and copy into agentscape directory
+* if you want to enable logging download the [logback](https://raw.githubusercontent.com/wiki/suegy/IA-AgentScape-Rover/resources/logback-stats.xml) configuration and copy into agentscape directory
 * if you have a logback file start your world `java -Dlogback.configurationFile=logback-stats.xml -jar lib/boot.jar ./RoverWorld.xml` this way
 
 #### Starting your agents
