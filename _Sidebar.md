@@ -1,7 +1,7 @@
 * [Home](https://github.com/suegy/IA-AgentScape-Rover/wiki)
+* [Student Guide](https://github.com/suegy/IA-AgentScape-Rover/wiki/Bath-Student-Guide)
 * [Setting up a Virtual machine](https://github.com/suegy/IA-AgentScape-Rover/wiki/AgentScape-Rover-Virtual-Machine-Guide)
 * [Rover Setup](https://github.com/suegy/IA-AgentScape-Rover/wiki/Instructions)
 * [Rover Overview](https://github.com/suegy/IA-AgentScape-Rover/wiki/About-The-Rover-Simulation)
 * [Running the Experiment](https://github.com/suegy/IA-AgentScape-Rover/wiki/Running-Rovers#running-the-rover)
 * [Writing an Agent](https://github.com/suegy/IA-AgentScape-Rover/wiki/Writing-your-own-Rover-Agent)
-* [Student Guide](https://github.com/suegy/IA-AgentScape-Rover/wiki/Bath-Student-Guide)
