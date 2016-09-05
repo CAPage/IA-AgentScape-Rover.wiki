@@ -16,6 +16,6 @@ _The code and setup was tested with Ubuntu 14.04 later versions or other distrib
   * use smartgit and clone the project into the projects folder, or
   * console guide:
     * open a terminal and cd into the projects folder `cd ~/Documents/projects` 
-    * git clone https://github.com/suegy/IA-AgentScape-Rover.git
+    * git clone https://github.com/capage/IA-AgentScape-Rover.git
   * name the new folder "IA-AgentScape-Rover" or something more to your liking but remember again to adjust later parts in the tutorial
-* continue [here](https://github.com/suegy/IA-AgentScape-Rover/wiki/AgentScape-Rover-Linux-Windows-Mac-Configuration#building-the-rover-infrastructure)
+* continue [here](https://github.com/capage/IA-AgentScape-Rover/wiki/AgentScape-Rover-Linux-Windows-Mac-Configuration#building-the-rover-infrastructure)
