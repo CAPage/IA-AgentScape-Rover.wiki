@@ -21,11 +21,11 @@ If you want another text editor you can install Eclipse or sublime or IntelliJ t
 
 
 ## Running AgentScape and the Rover Code:
-continue [here](https://github.com/suegy/IA-AgentScape-Rover/wiki/Running-Rovers#running-the-rover)
+continue [here](https://github.com/capage/IA-AgentScape-Rover/wiki/Running-Rovers#running-the-rover)
 
 ## Writing your own agent:
 ---
-continue [here](https://github.com/suegy/IA-AgentScape-Rover/wiki/Writing-your-own-Rover-Agent)
+continue [here](https://github.com/capage/IA-AgentScape-Rover/wiki/Writing-your-own-Rover-Agent)
 
 
 ## More HELP?
