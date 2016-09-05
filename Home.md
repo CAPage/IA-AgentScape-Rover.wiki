@@ -11,4 +11,4 @@ This wiki covers the setup, configuration and execution of a distributed virtual
 
 **If you have any questions or encounter problems feel free to contact us, or use the issue tracker**
 
-
+This wiki originally the work of [Swen Gaudl](https://github.com/suegy/) (2015), now maintained by [Charlie Ann Page](https://github.com/capage/) (2016-present).
