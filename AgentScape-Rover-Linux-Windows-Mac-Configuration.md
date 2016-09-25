@@ -10,7 +10,7 @@ Install and configure following software:
 * configure the Maven home path
 * install Eclipse or IntelliJ
 * Install agentscape into a folder which has write access from your current user account (tested is agentscape 2.0.0)
-*git clone this project into a directory relatively close to the agentscape one  `git clone https://github.com/suegy/IA-AgentScape-Rover.git`
+*git clone this project into a directory relatively close to the agentscape one  `git clone https://github.com/capage/IA-AgentScape-Rover.git`
 
 
 ### Building the rover infrastructure
